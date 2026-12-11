@@ -243,6 +243,16 @@ label.f textarea{min-height:84px;resize:vertical}
 .sel,#sp-sel,.chipbar select{max-width:100%;min-width:0;text-overflow:ellipsis}
 .e-today{display:flex;align-items:center;gap:10px;width:100%;margin:10px 0 0;padding:0 16px;min-height:56px;background:#fff;border:1px solid #D5D8DC;border-left:3px solid #B3261E;font:inherit;font-size:16px;font-weight:700;color:#1A1A1A;text-align:left;cursor:pointer}
 .e-today.done{border-left-color:#1B7F3B}.e-today .n{background:#B3261E;color:#fff;border-radius:12px;padding:2px 10px;font-size:14px}.e-today.done .n{background:#1B7F3B}.e-today i{margin-left:auto;font-style:normal;color:#6B7280}
+.pop-ov{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:16px}
+.pop-ov[hidden]{display:none}
+.pop{background:#fff;color:#1A1A1A;max-width:480px;width:100%;max-height:88vh;overflow:auto;border-top:6px solid #B3261E;box-shadow:0 12px 40px rgba(0,0,0,.35)}
+.pop-b{padding:18px 20px 8px}.pop .pt{display:inline-block;background:#B3261E;color:#fff;font-size:13px;font-weight:800;padding:2px 10px;margin:0 0 8px}
+.pop h2{font-size:22px;line-height:1.35;margin:0 0 6px}.pop .lead2{margin:0 0 12px;font-size:15px}
+.pop ul{margin:0 0 12px;padding-left:20px;font-size:15px;line-height:1.55}.pop li{margin:0 0 6px}
+.pop .box{background:#F6F3F2;border-left:3px solid #002C5F;padding:10px 12px;margin:0 0 12px;font-size:15px}
+.pop .src{font-size:12px;color:#6B7280;margin:0 0 8px}
+.pop-f{position:sticky;bottom:0;background:#fff;display:flex;gap:8px;flex-wrap:wrap;padding:10px 20px 18px;border-top:1px solid #ECEEF0}
+.pop-f .btn{flex:1 1 auto;min-height:46px}
 .rec-box{display:grid;gap:10px}.rec{background:#fff;border:1px solid #D5D8DC;border-left:3px solid #002C5F;padding:12px 14px}.rec b{display:block;font-size:17px;margin:2px 0 4px;line-height:1.4}.rec p{margin:0 0 10px}.rec-tag{font-size:13px;font-weight:800;color:#002C5F}
 .today-box{margin:12px 0 0;background:#fff;border:1px solid #D5D8DC;border-left:3px solid #002C5F;padding:10px 14px;text-align:left}
 .today-box h2{font-size:15px;margin:0 0 6px;color:#1A1A1A}
@@ -1855,7 +1865,21 @@ html[data-theme][data-design="e"] .ntc-apply .btn:not(.primary){border:1px solid
   <h1 class="page-title" id="h-notice" style="font-size:clamp(26px,5vw,38px)">공지·문의</h1>
   <p class="page-sub">문의 방법과 이 사이트에 대한 안내입니다.</p>
   <h2 style="font-size:20px;margin:24px 0 12px">공지</h2>
-  <ul class="notice-list" id="notice-list"><li class="ntc" id="ntc-risk2026">
+  <ul class="notice-list" id="notice-list"><li class="ntc" id="ntc-impersonate">
+    <span class="ntc-tag">주의 · 2027. 1. 8.부터 과태료</span>
+    <b class="ntc-title">안전보건교육기관 사칭 주의 안내</b>
+    <div class="ntc-more">
+      <p class="ntc-intro">등록된 안전보건교육기관을 사칭하는 행위는 금지되며, 2027. 1. 8.부터 500만원 이하의 과태료 대상입니다(고용노동부·안전보건공단 안내 포스터 기준). 사업주가 교육 대행 명목의 연락을 받았을 때 확인할 점을 정리했습니다.</p>
+      <div class="l27">
+        <div class="l27i"><span class="l27d">이런 연락은 의심</span><b class="l27t">기관 직원 사칭 · 과태료 협박 · 추가 비용 요구</b><p>고용노동부·안전보건공단·협회 직원을 사칭한 연락, 특정 기관에서 교육을 받지 않으면 과태료를 부과한다는 위협, 형식적인 교육 뒤 상담·보험·건강기능식품 판매나 추가 비용을 요구하는 경우를 조심하세요.</p></div>
+        <div class="l27i"><span class="l27d">꼭 알아두세요</span><b class="l27t">직접 교육하거나, 등록기관에 위탁</b><p>근로자 안전보건교육은 사업장에서 직접 실시하거나 <b>고용노동부에 등록한 교육기관</b>에 위탁해야 합니다. 계약 전에 등록기관인지 먼저 확인하세요.</p></div>
+        <div class="l27i"><span class="l27d">의심되면</span><b class="l27t">입금·계약은 잠시 보류</b><p>입금과 계약을 잠시 미루고, 공식 연락처로 직접 다시 확인하세요. 전화·문자·계약서·입금 내역 같은 증거는 남겨 두세요.</p></div>
+        <div class="l27i"><span class="l27d">신고·확인</span><b class="l27t">1350 · 경찰청 · 등록기관 명단</b><p>사칭 피해는 고용노동부 고객상담센터 <b>1350</b>(국번 없이), 금융사기는 경찰청 사이버범죄 신고시스템(ecrm.police.go.kr)에서 신고합니다. 등록된 교육기관 명단은 고용노동부 누리집에서 확인하세요.</p></div>
+      </div>
+      <p class="small"><a href="https://www.moel.go.kr/info/publict/publictDataList.do?searchSeq=478" target="_blank" rel="noopener noreferrer">고용노동부 교육기관 명단·사칭주의 안내 (새 창) ›</a></p>
+    </div>
+    <p class="small muted ntc-src">출처: 고용노동부·안전보건공단 「안전보건교육기관 사칭 주의」 안내 포스터를 읽기 쉽게 줄여 옮긴 참고용 안내입니다. 이 사이트는 공식 사이트가 아니므로 시행일·과태료·세부 내용은 고용노동부 누리집과 법령 원문으로 확인하세요.</p>
+  </li><li class="ntc" id="ntc-risk2026">
     <span class="ntc-tag">지침 2026. 11. 4. 시행 · 과태료 2027. 1. 1.~</span>
     <b class="ntc-title">「사업장 위험성평가에 관한 지침」<br>전부개정 안내</b>
     <div class="ntc-more">
@@ -2063,6 +2087,7 @@ html[data-theme][data-design="e"] .ntc-apply .btn:not(.primary){border:1px solid
     if(v==="rules")renderRules();
     if(v==="patrol"){renderPatrol();renderMach();renderActions();renderZch()}
     if(v==="home"||v==="today")renderToday();
+    if(v==="home"&&!window.__popShown){window.__popShown=1;setTimeout(function(){popOpen(false)},350)}
     if(v==="risk")renderRisk();
     if(v==="edu")renderEdu();
     if(v==="tbm")renderTbm();
@@ -2335,6 +2360,19 @@ html[data-theme][data-design="e"] .ntc-apply .btn:not(.primary){border:1px solid
     el.className="rec-box";
     el.innerHTML=R.length?R.slice(0,3).map(function(r,i){return '<div class="rec"><span class="rec-tag">'+(i+1)+'. '+esc(r.tag)+'</span><b>'+esc(r.t)+'</b><p class="small">'+esc(r.d)+'</p><button type="button" class="btn sm primary" data-go="'+r.go+'">'+esc(r.b)+' ›</button></div>'}).join("")+(R.length>3?'<p class="small muted">그 밖에 '+(R.length-3)+'가지가 더 있어요. 위 항목을 끝내면 이어서 나옵니다.</p>':""):'<div class="rec"><b>오늘 추천할 일이 없어요</b><p class="small">TBM, 고칠 일, 점검, 교육이 모두 최신 상태입니다.</p></div>';
     var lt=$("#today-late");if(lt)lt.innerHTML="";
+  }
+  /* ===== 사칭 주의 팝업 ===== */
+  var POPK="redzoneplus:pop-imp:v1",POPEND="2027-03-31";
+  function popClose(perm){var o=$("#pop-ov");if(o)o.hidden=true;if(perm){try{localStorage.setItem(POPK,today())}catch(e){}}}
+  function popOpen(force){
+    if(!force){if(today()>POPEND)return;try{if(localStorage.getItem(POPK)===today())return}catch(e){}}
+    var o=$("#pop-ov");
+    if(!o){o=document.createElement("div");o.id="pop-ov";o.className="pop-ov noprint";o.setAttribute("role","dialog");o.setAttribute("aria-modal","true");o.setAttribute("aria-labelledby","pop-t");
+      o.innerHTML='<div class="pop"><div class="pop-b"><span class="pt">사업주 주의</span><h2 id="pop-t">안전보건교육기관 사칭 주의</h2><p class="lead2">등록된 안전보건교육기관을 사칭하는 행위는 금지되며, <b>2027. 1. 8.부터 500만원 이하 과태료</b> 대상입니다.</p><p style="margin:0 0 4px;font-weight:800">이런 연락은 의심하세요</p><ul><li>고용노동부·안전보건공단·협회 직원이라며 연락</li><li>특정 기관에서 교육을 안 받으면 과태료를 부과한다는 말</li><li>형식적인 교육 뒤 보험·상담·물품 판매, 추가 비용 요구</li></ul><div class="box"><b>꼭 알아두세요</b><br>근로자 안전보건교육은 사업장에서 직접 하거나, <b>고용노동부에 등록한 교육기관</b>에 위탁해야 합니다.</div><p style="margin:0 0 4px;font-weight:800">의심되면</p><ul><li>입금·계약은 잠시 보류하고 공식 연락처로 다시 확인</li><li>사칭 피해 신고: 고용노동부 <b>1350</b> (국번 없이)</li><li>금융사기 신고: 경찰청 ecrm.police.go.kr</li></ul><p class="src">고용노동부·안전보건공단 안내 포스터를 줄여 옮긴 참고용 안내입니다. 이 사이트는 공식 사이트가 아닙니다.</p></div><div class="pop-f"><button type="button" class="btn primary" id="pop-more">자세히 보기</button><button type="button" class="btn" id="pop-today">오늘 하루 보지 않기</button><button type="button" class="btn" id="pop-x">닫기</button></div></div>';
+      document.body.appendChild(o);
+      o.addEventListener("click",function(e){if(e.target===o)popClose(false);if(e.target.closest("#pop-x"))popClose(false);if(e.target.closest("#pop-today"))popClose(true);if(e.target.closest("#pop-more")){popClose(false);go("notice");setTimeout(function(){var n=$("#ntc-impersonate");if(n){n.classList.add("open");n.scrollIntoView({block:"start"})}},60)}});
+      document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!o.hidden)popClose(false)})}
+    o.hidden=false;var pp=o.querySelector(".pop");if(pp)pp.scrollTop=0;var x=$("#pop-x");if(x)x.focus({preventScroll:true});if(pp)pp.scrollTop=0;
   }
   function doPrint(which){var d=today();$$(".print-foot").forEach(function(el){el.textContent="인쇄일 "+d+" · 안전수첩 · 참고용 기록이며 공식 평가·인증·감독 판단이 아닙니다."+(which==="actions"?" · 정렬: "+SORTS[sortMode]:"")});document.body.setAttribute("data-print",which);$("#print-bar").hidden=false;try{window.print()}catch(e){}}
   function endPrint(){document.body.removeAttribute("data-print");$("#print-bar").hidden=true}
